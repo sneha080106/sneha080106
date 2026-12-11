@@ -31,19 +31,13 @@ Personal portfolio with an AI chat assistant that answers questions about my ski
 🔗 **Repository:** [View Project](https://github.com/sneha080106/Shopnest)
 
 ---
-### ✨ AURA – Discover Your Spark
-An India-focused talent discovery platform designed to empower aspiring singers, dancers, and performers by connecting them with opportunities in the entertainment industry.
+**AURA — Discover Your Spark | Talent Discovery Platform**
 
-**Key Highlights:**
-- 🎤 Talent discovery and artist profiles.
-- 💃 Opportunities for aspiring singers and dancers.
-- 📝 Artist registration and application system.
-- 🔐 Authentication and role-based access.
-- 📊 Admin dashboard for managing applications.
+An India-focused talent discovery platform designed to connect aspiring singers, dancers, and performers with opportunities in the entertainment industry. Features artist registration, talent profiles, application management, and an admin dashboard to streamline talent discovery and recruitment.
 
-**Tech Stack:** React.js | TypeScript | Supabase
+**Tech:** React, TypeScript, Supabase
 
-🔗 **Repository:** [AURA – Discover Your Spark](https://github.com/sneha080106/aura-discover-your-spark)
+🔗 **Repository:** [View Project](https://github.com/sneha080106/aura-discover-your-spark)
 
 ---
 
