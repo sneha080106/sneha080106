@@ -49,18 +49,15 @@ An India-focused talent discovery platform designed to connect aspiring singers,
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sneha080106&show_icons=true&theme=tokyonight&count_private=true&include_all_commits=true&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sneha080106&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=sneha080106&theme=tokyonight&hide_border=true" />
-</p>
+![Sneha's GitHub Stats](https://github-readme-stats.vercel.app/api?username=sneha080106&show_icons=true&theme=tokyonight&hide_border=true)
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sneha080106&theme=tokyo-night&hide_border=true" />
-</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sneha080106&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=sneha080106&theme=tokyonight&hide_border=true)
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=sneha080106&theme=tokyo-night&hide_border=true)
 
 
 
