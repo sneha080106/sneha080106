@@ -49,8 +49,6 @@ An India-focused talent discovery platform designed to connect aspiring singers,
 
 ## 📊 GitHub Stats
 
-## 📊 GitHub Stats
-
 ![Sneha's GitHub Stats](https://github-readme-stats.vercel.app/api?username=sneha080106&show_icons=true&theme=tokyonight&hide_border=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sneha080106&layout=compact&theme=tokyonight&hide_border=true)
