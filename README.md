@@ -41,7 +41,7 @@ AI platform that transforms multilingual citizen requests into data-driven infra
 
 **AI Portfolio — Interactive AI-Powered Developer Portfolio**
 Personal portfolio with an AI chat assistant that answers questions about my skills, projects, and experience, plus a **JD Matcher & Resume Score** feature for job-fit analysis.
-**Tech:** Next.js, React, AI/LLM API
+**Tech:** React, AI/LLM API
 
 🔗 **Repository:** [View Project](https://github.com/sneha080106/ai-portfolio)
 
