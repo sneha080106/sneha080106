@@ -77,7 +77,6 @@ An India-focused talent discovery platform designed to connect aspiring singers,
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=sneha080106&theme=tokyonight&hide_border=true)
 
-![Contribution Calendar](https://ghchart.rshah.org/70a5fd/sneha080106)
 
 
 
